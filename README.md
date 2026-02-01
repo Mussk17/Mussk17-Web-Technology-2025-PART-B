@@ -1,34 +1,26 @@
 # Muskan Khorasi - Personal Portfolio Website
 
-Welcome to the personal portfolio website of Muskan Khorasi, an AI & Software Engineer specializing in developing cutting-edge AI-powered systems, including Retrieval-Augmented Generation (RAG) chatbots, Large Language Model (LLM) applications, and intelligent backend solutions. This portfolio showcases a selection of professional projects and skills, providing a comprehensive overview of Muskan's work in AI, software engineering, and backend development.
+Welcome to the personal portfolio website of **Muskan Khorasi**, an AI & Software Engineer. This portfolio highlights Muskan's expertise in **AI-powered systems**, **RAG chatbots**, **LLM applications**, and **backend development**. It provides a detailed view of the projects, skills, and academic background, showcasing Muskan's proficiency in creating intelligent and maintainable applications.
 
 ## Features
 
-* **Responsive Design**: The website is fully responsive, ensuring a seamless experience across devices including desktops, tablets, and mobiles.
-* **Interactive UI**: Includes a smooth navigation bar with animations, scroll effects, and interactive elements that enhance user experience.
-* **Project Showcase**: Featured projects include AI-powered chatbots, an e-commerce platform integrated with RAG technology, and a context-aware vehicle documentation chatbot.
-* **Skills & Expertise**: The website highlights key skills in AI systems, backend development, cloud integration, and other cutting-edge technologies.
-* **Education & Certifications**: Muskan's academic achievements, including a current MSc in Computer Science, and various professional certifications in AI and software engineering, are prominently displayed.
+* **Responsive Design**: Fully responsive layout that adapts to desktop, tablet, and mobile screens, ensuring an optimal experience across all devices.
+* **Interactive UI**: Smooth navigation and engaging animations, including scrolling effects and project card hover animations, designed to enhance user interaction.
+* **Project Showcase**: A section dedicated to showcasing key projects like AI-driven chatbots, an e-commerce platform, and vehicle documentation systems powered by AI.
+* **Skills & Expertise**: Displays a comprehensive list of technical skills in AI systems, backend technologies, and cloud solutions.
+* **Education & Certifications**: Highlights Muskan’s academic achievements and certifications in AI, software engineering, and other related fields.
 
 ## Technologies Used
 
-* **HTML/CSS**: The structure and styling of the website are built using standard web technologies, focusing on modern, clean design with a focus on accessibility.
-* **JavaScript**: Interactive elements are powered by JavaScript, with smooth scrolling, form handling, and animated page transitions.
-* **AWS & Cloud Technologies**: Integration of AWS services, including Bedrock and Titan Embeddings, to showcase AI-driven solutions.
-* **Backend Technologies**: Proficiency in Python, Django, Node.js, REST APIs, and database design (SQLite) for creating robust web applications.
+* **HTML**: The website’s structure and content are built using HTML5, ensuring semantic and accessible markup.
+* **CSS**: Styling and layout are achieved with custom CSS, utilizing modern design techniques and responsive grid systems.
+* **JavaScript**: Interactive elements, such as smooth scrolling, form validation, and animations, are powered by JavaScript for a dynamic user experience.
 
 ## Key Sections
 
-* **Hero Section**: A welcoming section with a brief introduction to Muskan’s expertise.
-* **About Me**: A detailed description of Muskan’s background, focusing on expertise in AI and backend development.
-* **Projects**: A gallery of key projects, including detailed descriptions, technologies used, and outcomes.
-* **Skills**: A breakdown of technical skills, categorized into AI, Backend Development, and Cloud/Tools.
-* **Education & Certifications**: An overview of academic and professional qualifications.
-* **Contact**: A contact form for users to reach out to Muskan for collaborations, job opportunities, or general inquiries.
-
-## Contact
-
-* **Email**: [khorasimuskan1@gmail.com](mailto:khorasimuskan1@gmail.com)
-* **LinkedIn**: [linkedin.com/in/muskan-khorasi-55915b227](https://linkedin.com/in/muskan-khorasi-55915b227)
-
-
+* **Hero Section**: A welcoming introduction with a brief description of Muskan’s expertise and two main call-to-action buttons.
+* **About Me**: A detailed overview of Muskan’s background, focusing on AI and backend development skills.
+* **Skills**: A breakdown of Muskan’s technical skills in categories like AI/LLM Systems, Backend Development, and Cloud Technologies.
+* **Projects**: Featured projects, with descriptions and technologies used, showcasing practical applications of Muskan’s expertise.
+* **Education & Certifications**: Information about Muskan’s academic qualifications and professional certifications.
+* **Contact**: A contact form for visitors to reach out for collaborations or inquiries.
